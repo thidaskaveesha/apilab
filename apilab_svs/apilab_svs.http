@@ -1,0 +1,6 @@
+@apilab_svs_HostAddress = http://localhost:5298
+
+GET {{apilab_svs_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

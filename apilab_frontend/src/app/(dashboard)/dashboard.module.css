@@ -1,0 +1,73 @@
+.layoutWrapper {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  max-height: 100vh;
+  overflow: hidden;
+}
+
+.headerWrapper {
+  width: 100%;
+  border-bottom: 1px solid #eaeaea;
+  background-color: #fff;
+  z-index: 20;
+  flex-shrink: 0;
+}
+
+.contentContainer {
+  display: flex;
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  background-color: #fcfcfc;
+}
+
+/* Sidebar as a vertically centered dock */
+.sidebarDock {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Allow children to manage their own layout within full height */
+  align-items: center;
+  width: 200px; 
+  height: 100%;
+  padding: 0; /* Keep 0 to ensure height calculation is perfect */
+  background-color: transparent;
+  z-index: 10;
+  border-right: 1px solid #eaeaea;
+  flex-shrink: 0;
+  overflow: hidden; /* Sidebar internal component handles its own scrolling */
+}
+
+.mainContent {
+  flex: 1;
+  overflow: auto; /* Scrolls both X and Y axis if content overflows */
+  padding: 2rem;
+}
+
+/* Responsive behavior: Dock turns into a bottom navigation bar on small screens */
+@media (max-width: 768px) {
+  .contentContainer {
+    flex-direction: column;
+  }
+  
+  .sidebarDock {
+    order: 2; /* Put dock at the bottom on mobile */
+    width: 100%;
+    height: 70px;
+    flex-direction: row;
+    padding: 0;
+    border-right: none;
+    border-top: 1px solid #eaeaea;
+    background-color: #fff;
+    z-index: 20;
+    flex-shrink: 0;
+    overflow: hidden; /* Changed from overflow-x: auto so the scroll happens inside navTop specifically */
+  }
+  
+  .mainContent {
+    order: 1;
+    padding: 1rem;
+    overflow: auto;
+    /* padding-bottom removed, flex + 100vh handles the sizing precisely */
+  }
+}

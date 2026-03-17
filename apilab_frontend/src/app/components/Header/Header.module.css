@@ -1,0 +1,65 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 2rem;
+  height: 60px;
+  border-bottom: 1px solid #eaeaea;
+  border-bottom: 1px solid black;
+}
+
+.logoContainer {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.brandName {
+  font-weight: 600;
+  color: #333;
+  font-size: 1.4rem;
+}
+
+.userContainer {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.userName {
+  color: #555;
+  font-size: 0.95rem;
+  font-weight: 500;
+  margin-left: -12px;
+}
+
+.userAvatar {
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+  width: 36px;
+  height: 36px;
+}
+
+.logo{
+    width: auto;
+    height: 30px;
+}
+
+.userImage {
+    width: auto;
+    height: 30px;
+    margin-right: 0;
+}
+
+.colorOcean{
+   color: #40a2f7;
+}
+
+.colorBlue{
+   color: #1b17ff;
+}

@@ -1,0 +1,84 @@
+.container{
+  /* background: linear-gradient(217deg, #e2e2e2 0%, #08368c 0%, #fa0707 100%); */
+  min-width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.FormHeader{
+  margin-bottom: 15px;
+  font-size: 24px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.card{
+  background: #fff;
+  width: 400px;   
+  height: auto;
+  padding: 20px 40px;
+  box-shadow: 8px 8px 0 rgba(0,0,0,1);
+  text-align: left;
+  border: 1px solid black;
+}
+
+.inputField label{
+  display: block;
+  margin-bottom: 5px;
+  font-size: 12px;
+  font-weight: bold;
+  color: #333;
+}
+
+.inputField input{
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #b0b0b0;
+}
+
+.inputField input:focus{
+  outline: none;
+  border-color: #08368c;
+  box-shadow: 0 0 5px rgba(8,54,140,0.5);
+}
+
+.loginButton{
+  display: block;   
+  margin: 4px auto;    
+  width: 50%;
+  padding: 10px;
+  background: #0070f3;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 5px 5px 0 rgba(0,0,0,1);
+}
+
+.loginButton:active{
+  transform: translate(2px, 2px);
+  box-shadow: 4px 4px 0 rgba(0,0,0,1);
+}
+
+.loginButton:focus{
+  outline: none;
+  box-shadow: 4px 4px 0 rgba(0,0,0,1);
+} 
+
+.loginButton:hover{
+  background: #0060d0;
+  transform: scale(1.015);
+  box-shadow:  4px 4px 0 rgba(0,0,0,1);
+}
+
+.credit{
+  font-size: 10px;
+  display: block;
+  text-align: center;
+  margin-top: 15px;
+  color: #555;
+}

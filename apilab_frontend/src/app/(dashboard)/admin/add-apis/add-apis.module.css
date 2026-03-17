@@ -1,0 +1,213 @@
+.container {
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.card {
+  padding: 2rem;
+  border: 1px solid #363636;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.25rem;
+}
+
+.label {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #444;
+  margin-bottom: 0.5rem;
+}
+
+.input, .select {
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.input:focus, .select:focus {
+  border-color: #0070f3;
+}
+
+.sectionTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #333;
+  margin: 2rem 0 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.parameterCard {
+  border: 1px solid #eaeaea;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  background-color: #fcfcfc;
+  position: relative;
+}
+
+.parameterHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  font-weight: 600;
+  color: #555;
+}
+
+.row {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.checkboxContainer {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+
+}
+
+.checkbox {
+  width: 18px;
+  height: 18px;
+}
+
+.button {
+  padding: 0.6rem 1.2rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid black;
+  transition: background-color 0.2s;
+  box-shadow: 3px 3px 0 rgba(0,0,0,1);
+}
+
+.primaryButton {
+  background-color: #0070f3;
+  color: #fff;
+}
+
+.primaryButton:hover {
+  background-color: #0060d0;
+}
+
+.primaryButton:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.secondaryButton {
+  background-color: #e2e8f0;
+  color: #333;
+}
+
+.secondaryButton:hover {
+  background-color: #cbd5e1;
+}
+
+.dangerButton {
+  background-color: #fef2f2;
+  color: #ef4444;
+  border: 1px solid #fecaca;
+  padding: 0.5rem 1rem;
+  box-shadow: 3px 3px 0 #ef4444;
+}
+
+.dangerButton:hover {
+  background-color: #fee2e2;
+}
+
+.childParameterSection {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px dashed #eaeaea;
+}
+
+.childParameterTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #444;
+  margin-bottom: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.childParameterRow {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+  background-color: #fff;
+  padding: 1rem;
+  border-radius: 6px;
+  border: 1px solid #eaeaea;
+}
+
+.submitSection {
+  margin-top: 2rem;
+  display: flex;
+  justify-content: flex-end;
+  border-top: 1px solid #eaeaea;
+  padding-top: 1.5rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .row {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .card {
+    padding: 1.5rem;
+  }
+  
+  .childParameterRow {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .childParameterRow > .col:last-child,
+  .childParameterRow > button {
+    align-self: flex-start;
+    margin-top: 0;
+  }
+  
+  .checkboxContainer {
+    margin-top: 0;
+    margin-bottom: 0.5rem;
+  }
+  
+  .col > div {
+    justify-content: flex-start !important;
+  }
+  
+  .sectionTitle {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+}
